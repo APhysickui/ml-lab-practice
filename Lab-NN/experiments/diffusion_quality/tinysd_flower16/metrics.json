@@ -1,0 +1,71 @@
+{
+  "base": "segmind/tiny-sd",
+  "revision": "cad0bd7495fa6c4bcca01b19a723dc91627fe84f",
+  "rank": 4,
+  "lr": 0.00012,
+  "batch": 8,
+  "train_images": 12592,
+  "steps": 1574,
+  "training_size": 256,
+  "sampling_size": 512,
+  "validation_images": 128,
+  "validation_per_class": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "pretrained_mse": 0.21784729044884443,
+  "best_validation_mse": 0.18242474691942334,
+  "best_step": 1574,
+  "history": [
+    {
+      "step": 400,
+      "validation_mse": 0.18321672268211842
+    },
+    {
+      "step": 800,
+      "validation_mse": 0.18273245729506016
+    },
+    {
+      "step": 1200,
+      "validation_mse": 0.1825228864327073
+    },
+    {
+      "step": 1574,
+      "validation_mse": 0.18242474691942334
+    }
+  ],
+  "trainable_parameters": 109056,
+  "classes": {
+    "astilbe": 0,
+    "bellflower": 1,
+    "black_eyed_susan": 2,
+    "calendula": 3,
+    "california_poppy": 4,
+    "carnation": 5,
+    "common_daisy": 6,
+    "coreopsis": 7,
+    "daffodil": 8,
+    "dandelion": 9,
+    "iris": 10,
+    "magnolia": 11,
+    "rose": 12,
+    "sunflower": 13,
+    "tulip": 14,
+    "water_lily": 15
+  },
+  "seconds": 442.08817410000484
+}

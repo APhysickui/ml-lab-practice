@@ -1,0 +1,75 @@
+{
+  "seeds": [
+    7,
+    23,
+    41
+  ],
+  "real_validation_total": 3139,
+  "real_validation_correct": 2762,
+  "generated_per_method": 48,
+  "methods": {
+    "pixel_ddim": {
+      "correct": 21,
+      "per_class": {
+        "astilbe": 2,
+        "bellflower": 2,
+        "black_eyed_susan": 1,
+        "calendula": 0,
+        "california_poppy": 3,
+        "carnation": 1,
+        "common_daisy": 1,
+        "coreopsis": 2,
+        "daffodil": 2,
+        "dandelion": 1,
+        "iris": 2,
+        "magnolia": 2,
+        "rose": 0,
+        "sunflower": 0,
+        "tulip": 1,
+        "water_lily": 1
+      }
+    },
+    "base": {
+      "correct": 27,
+      "per_class": {
+        "astilbe": 3,
+        "bellflower": 3,
+        "black_eyed_susan": 3,
+        "calendula": 2,
+        "california_poppy": 0,
+        "carnation": 0,
+        "common_daisy": 3,
+        "coreopsis": 1,
+        "daffodil": 2,
+        "dandelion": 0,
+        "iris": 0,
+        "magnolia": 3,
+        "rose": 2,
+        "sunflower": 2,
+        "tulip": 0,
+        "water_lily": 3
+      }
+    },
+    "lora": {
+      "correct": 26,
+      "per_class": {
+        "astilbe": 3,
+        "bellflower": 0,
+        "black_eyed_susan": 1,
+        "calendula": 1,
+        "california_poppy": 3,
+        "carnation": 0,
+        "common_daisy": 3,
+        "coreopsis": 2,
+        "daffodil": 1,
+        "dandelion": 3,
+        "iris": 0,
+        "magnolia": 2,
+        "rose": 1,
+        "sunflower": 2,
+        "tulip": 1,
+        "water_lily": 3
+      }
+    }
+  }
+}
