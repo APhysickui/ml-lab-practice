@@ -1,0 +1,67 @@
+{
+  "kind": "unet",
+  "size": 24,
+  "steps": 10000,
+  "batch_size": 32,
+  "learning_rate": 0.0008,
+  "device": "cuda",
+  "bf16": true,
+  "train_images": 2070,
+  "validation_images": 515,
+  "classes": {
+    "astilbe": 0,
+    "bellflower": 1,
+    "calendula": 2
+  },
+  "best_step": 10000,
+  "best_validation_mse": 0.11011221259832382,
+  "parameters": 718691,
+  "seconds": 415.3034345000051,
+  "history": [
+    {
+      "step": 1,
+      "validation_mse": 1.086482286453247
+    },
+    {
+      "step": 1000,
+      "validation_mse": 0.14247530698776245
+    },
+    {
+      "step": 2000,
+      "validation_mse": 0.12740975618362427
+    },
+    {
+      "step": 3000,
+      "validation_mse": 0.12011276930570602
+    },
+    {
+      "step": 4000,
+      "validation_mse": 0.11628211289644241
+    },
+    {
+      "step": 5000,
+      "validation_mse": 0.11409647017717361
+    },
+    {
+      "step": 6000,
+      "validation_mse": 0.11275669187307358
+    },
+    {
+      "step": 7000,
+      "validation_mse": 0.11181285977363586
+    },
+    {
+      "step": 8000,
+      "validation_mse": 0.11109776794910431
+    },
+    {
+      "step": 9000,
+      "validation_mse": 0.11054664850234985
+    },
+    {
+      "step": 10000,
+      "validation_mse": 0.11011221259832382
+    }
+  ],
+  "initial": null
+}
