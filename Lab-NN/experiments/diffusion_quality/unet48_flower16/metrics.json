@@ -1,0 +1,122 @@
+{
+  "kind": "unet",
+  "size": 48,
+  "steps": 20000,
+  "batch_size": 32,
+  "data_root": "flower16_data",
+  "diffusion_steps": 300,
+  "learning_rate": 0.0008,
+  "device": "cuda",
+  "bf16": true,
+  "train_images": 12592,
+  "validation_images": 3139,
+  "classes": {
+    "astilbe": 0,
+    "bellflower": 1,
+    "black_eyed_susan": 2,
+    "calendula": 3,
+    "california_poppy": 4,
+    "carnation": 5,
+    "common_daisy": 6,
+    "coreopsis": 7,
+    "daffodil": 8,
+    "dandelion": 9,
+    "iris": 10,
+    "magnolia": 11,
+    "rose": 12,
+    "sunflower": 13,
+    "tulip": 14,
+    "water_lily": 15
+  },
+  "best_step": 20000,
+  "best_validation_mse": 0.07427933067083359,
+  "parameters": 720355,
+  "seconds": 771.4381573999999,
+  "history": [
+    {
+      "step": 1,
+      "validation_mse": 1.0314940214157104
+    },
+    {
+      "step": 1000,
+      "validation_mse": 0.1087297648191452
+    },
+    {
+      "step": 2000,
+      "validation_mse": 0.09354524314403534
+    },
+    {
+      "step": 3000,
+      "validation_mse": 0.0855388343334198
+    },
+    {
+      "step": 4000,
+      "validation_mse": 0.08174652606248856
+    },
+    {
+      "step": 5000,
+      "validation_mse": 0.0797630175948143
+    },
+    {
+      "step": 6000,
+      "validation_mse": 0.07856688648462296
+    },
+    {
+      "step": 7000,
+      "validation_mse": 0.07773607224225998
+    },
+    {
+      "step": 8000,
+      "validation_mse": 0.07712405920028687
+    },
+    {
+      "step": 9000,
+      "validation_mse": 0.07662449777126312
+    },
+    {
+      "step": 10000,
+      "validation_mse": 0.07623133063316345
+    },
+    {
+      "step": 11000,
+      "validation_mse": 0.07589824497699738
+    },
+    {
+      "step": 12000,
+      "validation_mse": 0.07561624050140381
+    },
+    {
+      "step": 13000,
+      "validation_mse": 0.07536721229553223
+    },
+    {
+      "step": 14000,
+      "validation_mse": 0.0751393660902977
+    },
+    {
+      "step": 15000,
+      "validation_mse": 0.07495839893817902
+    },
+    {
+      "step": 16000,
+      "validation_mse": 0.07478415220975876
+    },
+    {
+      "step": 17000,
+      "validation_mse": 0.07464402168989182
+    },
+    {
+      "step": 18000,
+      "validation_mse": 0.07451019436120987
+    },
+    {
+      "step": 19000,
+      "validation_mse": 0.07438801229000092
+    },
+    {
+      "step": 20000,
+      "validation_mse": 0.07427933067083359
+    }
+  ],
+  "initial": null
+}
