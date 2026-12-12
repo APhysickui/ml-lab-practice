@@ -1,0 +1,24 @@
+{
+  "source": "Kaggle rahmabenhassine/flower-classification-final v1",
+  "archive_sha256": "3e7d38a032d00681cedb039356a48247a73b9487ec67aefdd77b67f6d8e2f28f",
+  "counts": {
+    "astilbe": 737,
+    "bellflower": 873,
+    "black_eyed_susan": 1000,
+    "calendula": 978,
+    "california_poppy": 1022,
+    "carnation": 923,
+    "common_daisy": 980,
+    "coreopsis": 1047,
+    "daffodil": 970,
+    "dandelion": 1052,
+    "iris": 1054,
+    "magnolia": 1048,
+    "rose": 999,
+    "sunflower": 1027,
+    "tulip": 1048,
+    "water_lily": 982
+  },
+  "total_images": 15740,
+  "course_images_sha256_match": 2588
+}

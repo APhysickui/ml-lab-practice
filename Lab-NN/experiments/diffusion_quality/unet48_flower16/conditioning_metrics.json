@@ -1,0 +1,27 @@
+{
+  "noise_and_timestep_seed": 43,
+  "wrong_label_seed": 67,
+  "classes": 16,
+  "validation_images": 3139,
+  "validation_images_by_class": {
+    "calendula": 206,
+    "tulip": 204,
+    "daffodil": 202,
+    "iris": 223,
+    "california_poppy": 202,
+    "magnolia": 198,
+    "bellflower": 170,
+    "carnation": 181,
+    "coreopsis": 192,
+    "sunflower": 224,
+    "dandelion": 189,
+    "water_lily": 203,
+    "black_eyed_susan": 220,
+    "rose": 197,
+    "astilbe": 131,
+    "common_daisy": 197
+  },
+  "correct_label_mse": 0.07427926361560822,
+  "wrong_label_mse": 0.07497075200080872,
+  "no_label_mse": 0.07460497319698334
+}
