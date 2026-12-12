@@ -1,0 +1,11 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/Lab-NN/flowers/
+/datasets/
+/pretrained/
+/outputs/
