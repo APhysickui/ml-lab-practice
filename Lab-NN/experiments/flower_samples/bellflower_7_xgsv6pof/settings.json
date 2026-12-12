@@ -1,0 +1,10 @@
+{
+  "model_dir": "experiments/diffusion_quality/unet48_continued",
+  "flower": "bellflower",
+  "resolution": 48,
+  "count": 4,
+  "seed": 7,
+  "ddim_steps": 50,
+  "guidance": 2.5,
+  "device": "cpu"
+}
